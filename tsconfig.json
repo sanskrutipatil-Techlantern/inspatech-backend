@@ -1,0 +1,52 @@
+{
+   "compilerOptions": {
+      /* =========================
+       BASIC PROJECT SETUP
+    ========================== */
+      "rootDir": "./src",
+      "outDir": "./dist",
+      /* =========================
+       TARGET & MODULE
+    ========================== */
+      "target": "ES2020",
+      "module": "commonjs",
+      /* =========================
+       NODE ENVIRONMENT
+    ========================== */
+      "typeRoots": [
+         "./node_modules/@types",
+         "./src/types"
+      ],
+      /* =========================
+       OUTPUT SETTINGS
+    ========================== */
+      "sourceMap": true,
+      "declaration": false,
+      /* =========================
+       TYPE SAFETY
+    ========================== */
+      "strict": true,
+      "noUncheckedIndexedAccess": true,
+      "exactOptionalPropertyTypes": true,
+      /* =========================
+       MODULE COMPATIBILITY
+    ========================== */
+      "esModuleInterop": true,
+      /* =========================
+       DECORATORS (MANDATORY FOR TYPEORM)
+    ========================== */
+      "experimentalDecorators": true,
+      "emitDecoratorMetadata": true,
+      /* =========================
+       QUALITY OF LIFE
+    ========================== */
+      "skipLibCheck": true
+   },
+   "include": [
+      "src/**/*"
+   ],
+   "ts-node": {
+      "files": true,
+      "transpileOnly": true
+   }
+}
